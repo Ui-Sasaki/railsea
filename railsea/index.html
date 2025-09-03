@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Railsea — Book Summary & Analysis</title>
+  <meta name="description" content="School project website for Railsea: chapter summaries, character profiles, themes, and glossary." />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container bar">
+      <div class="logo">RAILSEA summer hw ಠ_ಠ</div>
+      <nav class="hide-on-mobile">
+        <a href="#about">About</a>
+        <a href="#chapters">Chapters</a>
+        <a href="#characters">Characters</a>
+        <a href="#themes">Themes</a>
+        <a href="#glossary">Glossary</a>
+      </nav>
+      <div class="spacer"></div>
+      <label class="search" title="Search chapters & characters">
+        <span>🔎</span>
+        <input id="q" placeholder="Search chapters & characters…" aria-label="Search" />
+      </label>
+      <button id="mode" class="btn" aria-pressed="false" title="Toggle dark mode">Toggle</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container grid cols-2">
+        <div>
+          <h1 class="headline">Railsea: <span class="accent">Summary & Analysis</span></h1>
+          <p class="muted">An overview of the novel’s plot structure, characters, key themes, and terminology made by UI and a teeny tiny bit of help from AI to help me summarize my own summary!!
+            <br> just for you Mr. Wetzel (oh and the drawings are all AI coz I can't draw that)
+          </p>
+          <div class="chips">
+            <span class="chip">Book Summary</span>
+            <span class="chip">Character Profiles</span>
+            <span class="chip">Themes & Analysis</span>
+            <span class="chip">Glossary</span>
+          </div>
+
+          <br>
+          <div class="cta-row">
+            <a class="btn primary" href="#chapters">Read the Summary Per Section</a>
+            <a class="btn" href="#characters">Meet the characters!</a>
+          </div>
+        </div>
+        <div>
+          <div class="cover">
+            <div class="emoji" aria-hidden="true">🚂</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <!-- About -->
+      <section id="about" class="section">
+        <h2>About this project</h2>
+        <div class="card">
+          <p>Because of the fact that our homework for reading Railsea was to make something unique and physical, I only had the ability to make websites and absolutely zero talent on drawing. 
+            All summaries are written in my own words (and AI's summary of my summary) based on my reading. Hope you enjoy my sweat and tears!!
+            <br>oh and these r the things I tried to do to make stuff unique:D ↓</p>
+          <div class="grid-3 top-gap">
+            <div class="card"><strong>Collapsible chapters</strong><br/>Open only the parts you need!!</div>
+            <div class="card"><strong>World notes</strong><br/>Quick glossary for unique terms.</div>
+            <div class="card"><strong>Simple structure</strong><br/>Plain HTML, CSS, and JavaScript (easier for you to see HEHEHE)</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapters -->
+      <section id="chapters" class="section">
+        <h2>Chapter-by-chapter summary</h2>
+        <div class="card header-row">
+          <div><span class="pill" id="count">0 shown</span></div>
+        </div>
+        <div id="accordion" class="accordion" role="region" aria-label="Chapters"></div>
+      </section>
+
+      <!-- Characters -->
+      <section id="characters" class="section">
+        <h2>Characters</h2>
+        <div id="people" class="grid-3"></div>
+      </section>
+
+      <!-- Themes -->
+      <section id="themes" class="section">
+        <h2>Themes &amp; Motifs</h2>
+        <div id="themesGrid" class="grid-2"></div>
+      </section>
+
+      <!-- Glossary -->
+      <section id="glossary" class="section">
+        <h2>Glossary</h2>
+        <div class="card">
+          <div id="dl" class="dl"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <a href="#top" class="top" title="Back to top" aria-label="Back to top">↑</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
